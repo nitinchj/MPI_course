@@ -2,7 +2,7 @@
 
 ## Basics
 #SBATCH -N 1                   # number of nodes
-#SBATCH --tasks-per-node=32    # number of processes per node
+#SBATCH --tasks-per-node=8     # number of processes per node
 #SBATCH -t 00:05:00            # job-time – here 5 min
 
 ## Accounting/Reservation
