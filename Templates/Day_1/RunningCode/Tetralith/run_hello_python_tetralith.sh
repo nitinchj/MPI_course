@@ -20,6 +20,9 @@
 cat $0
 
 module purge
+module load buildtool-easybuild/.5.1.1-hpce5ba34320  
+module load GCC/13.2.0
+module load OpenMPI/4.1.6
 module load Python/3.11.5
 module load SciPy-bundle/2023.11
 module load mpi4py/3.1.5
