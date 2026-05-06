@@ -27,4 +27,4 @@ module load Python/3.11.5
 module load SciPy-bundle/2023.11
 module load mpi4py/3.1.5
 
-mpprun -q  python3 hello_mpi.py
+mpirun python3 hello_mpi.py
