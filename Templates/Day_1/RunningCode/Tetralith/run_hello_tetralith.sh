@@ -19,5 +19,4 @@
 # write this script to stdout-file - useful for scripting errors
 cat $0
 
-
 mpprun -q mpihello
