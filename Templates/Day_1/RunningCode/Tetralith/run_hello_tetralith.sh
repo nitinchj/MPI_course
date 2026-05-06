@@ -7,10 +7,10 @@
 
 ## Accounting/Reservation
 #SBATCH -A naiss2026-4-66
-##SBATCH --reservation=mpi-course-1day
-##SBATCH --reservation=mpi-course-2day
-##SBATCH --reservation=mpi-course-3day
-##SBATCH --reservation=mpi-course-4day
+##SBATCH --reservation=mpicourse-2026-05-20
+##SBATCH --reservation=mpicourse-2026-05-21
+##SBATCH --reservation=mpicourse-2026-05-27
+##SBATCH --reservation=mpicourse-2026-05-28
 
 ## Output/Error files
 #SBATCH -o result_mpihello_%j.out
@@ -20,4 +20,4 @@
 cat $0
 
 
-mpprun mpihello
+mpprun -q mpihello
