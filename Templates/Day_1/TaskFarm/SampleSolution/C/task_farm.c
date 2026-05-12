@@ -2,7 +2,7 @@
 #include <mpi.h>
 #include "integration2D.h"
 #include "pi_square.h"
-#include "gauss.h"
+#include "gauss2d.h"
 
 int main(int argc, char **argv)
 {
