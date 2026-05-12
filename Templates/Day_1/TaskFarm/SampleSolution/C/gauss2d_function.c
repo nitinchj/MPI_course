@@ -1,12 +1,12 @@
 #include <stdio.h>
 #include <math.h>
-#include "gauss.h"
+#include "gauss2d.h"
 
 // parameters N and h
 #define NSIZE 44800
 #define STEPSIZE 0.0002
 
-int gauss()
+int gauss2d()
 {
 
   double xpos, ypos;
