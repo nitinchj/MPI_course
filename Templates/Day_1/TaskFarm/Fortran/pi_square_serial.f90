@@ -2,7 +2,7 @@ Program pi
 
   implicit none
 
-  integer, parameter :: finval = 20000
+  integer, parameter :: finval = 2000000000
   double precision :: pi_square = 0.0d0
   double precision :: factor
   integer:: i
