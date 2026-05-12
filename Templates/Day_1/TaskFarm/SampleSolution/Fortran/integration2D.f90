@@ -7,7 +7,7 @@ contains
   !Source code adapted from W. Gropp, E. Lusk, and A. Skjellum
   subroutine integration2d(n)
     ! get the number of bins as dummy argument
-    integer intend(in) :: n
+    integer, intent(in) :: n
 
     double precision PI 
     parameter (PI = 3.141592653589793238462643d0)
