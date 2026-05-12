@@ -19,7 +19,7 @@ int main(int argc, char **argv)
   // check that we have at least three cores
   if (size < 3)
     {
-      printf("We have %d ranks and require at least three", rank);
+      printf("We have %d ranks and require at least three ranks", size);
       MPI_Abort(MPI_COMM_WORLD,1);
     }
 
