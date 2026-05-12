@@ -33,10 +33,10 @@ int main(int argc, char **argv)
       pi_square();
       break;
     case 1:
-      integration2D(20000);
+      integration2d(20000);
       break;
     case 2:
-      gauss();
+      gauss2d();
       break;
     }
   end_time = MPI_Wtime();
