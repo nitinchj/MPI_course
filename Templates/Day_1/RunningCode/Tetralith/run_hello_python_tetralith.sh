@@ -1,7 +1,6 @@
 #!/bin/bash
 
 ## Basics
-#SBATCH -t 00:05:00
 #SBATCH -N 1                   # number of nodes
 #SBATCH --tasks-per-node=8     # number of processes per node
 #SBATCH -t 00:05:00            # job-time – here 5 min

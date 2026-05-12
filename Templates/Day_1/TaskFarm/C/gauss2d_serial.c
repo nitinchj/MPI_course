@@ -14,15 +14,15 @@ int main()
 
 
   for ( int i = 0; i < NSIZE; i++)
+  {
+    xpos = (double) i * STEPSIZE;
+    for (int j = i+1; j < NSIZE; j++ )
     {
-      xpos = (double) i * STEPSIZE;
-      for (int j = i+1; j < NSIZE; j++ )
-	{
-	  ypos = (double) j * STEPSIZE;
-	  double xvecSquare = xpos*xpos + ypos*ypos;
-	  integral += exp(-xvecSquare) * STEPSIZE * STEPSIZE;
-	}  // j-loop
-    }  // i-loop
+      ypos = (double) j * STEPSIZE;
+      double xvecSquare = xpos*xpos + ypos*ypos;
+      integral += exp(-xvecSquare) * STEPSIZE * STEPSIZE;
+    }  // j-loop
+  }  // i-loop
     
   integral *= 8.0;
 
