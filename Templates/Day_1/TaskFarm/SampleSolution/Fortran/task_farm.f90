@@ -31,7 +31,7 @@ program taskfarm
      call pi()
   case (1)
      call integration2d(20000)
-  case (3)
+  case (2)
      call gauss2d()
   end select
   
