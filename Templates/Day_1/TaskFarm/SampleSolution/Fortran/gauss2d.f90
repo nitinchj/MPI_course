@@ -10,7 +10,7 @@ contains
     double precision, parameter :: stepsize = 0.0002D0
     
     double precision :: xpos, ypos
-    double precision :: integralt
+    double precision :: integral
 
     ! summation indices
     integer :: i, j
