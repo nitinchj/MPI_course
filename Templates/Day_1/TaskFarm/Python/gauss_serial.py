@@ -14,5 +14,6 @@ for i in range(nsize):
 
 integral *= 8.0
 
-print("Pi^2 = {:.10f}".format(integral))        
+print("Pi^2 = {:.5f} for n: {} and stepsize: {:.6f}".format(integral, 
+nsize, stepsize))        
 
