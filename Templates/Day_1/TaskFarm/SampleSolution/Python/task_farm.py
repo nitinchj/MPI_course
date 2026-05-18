@@ -23,4 +23,4 @@ end_time = MPI.Wtime()
 time_taken = end_time - start_time
 
 print("I am rank: {} out of {} and took {:.2f} seconds".format(rank, 
-size, time_taken)
+size, time_taken))
