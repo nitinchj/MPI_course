@@ -9,7 +9,8 @@ size = my_comm.Get_size()
 rank = my_comm.Get_rank()
 
 if size < 3:
-    print("We have {} ranks and require at least three ranks".format(size))
+    print("We have {} ranks and require at least three ranks!".format(size))
+    print("Aborting execution!")
     MPI.COMM_WORLD.Abort(1)
 
 start_time = MPI.Wtime()
