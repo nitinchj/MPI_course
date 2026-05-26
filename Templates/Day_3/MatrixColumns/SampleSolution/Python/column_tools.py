@@ -44,4 +44,4 @@ def create_local_matrix(dim, grid_rows, grid_cols, rank):
             = np.arange(start_col + (c + start_row)*dim, \
                         start_col + (c + start_row)*dim + local_cols)
     
-    return(m_loc)
+    return m_loc

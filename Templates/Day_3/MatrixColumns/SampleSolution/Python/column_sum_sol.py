@@ -18,7 +18,7 @@ mat_loc = ct.create_local_matrix(dim, grid_rows, grid_cols, rank)
 colour = rank%grid_cols
 column_com = my_comm.Split(colour)
 
-# crate row communicators
+# create row communicators
 colour = rank//grid_cols
 row_com = my_comm.Split(colour)
 
@@ -30,7 +30,6 @@ column_sum = column_com.reduce(local_sum,  op=MPI.SUM, root=0)
 if column_com.Get_rank() == 0:
     sum_buffer = row_com.gather(column_sum, root=0)
     if row_com.Get_rank() == 0:
-        print("sum_buffer:", sum_buffer)
         global_sum = sum_buffer[0]
         for i in range(1, len(sum_buffer)):
             global_sum = np.append(global_sum,sum_buffer[i])
