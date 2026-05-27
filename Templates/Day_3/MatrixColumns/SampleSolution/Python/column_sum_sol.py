@@ -31,11 +31,11 @@ if column_com.Get_rank() == 0:
     sum_buffer = row_com.gather(column_sum, root=0)
     if row_com.Get_rank() == 0:
         global_sum = np.concatenate(sum_buffer)
-        print("Global partial sum:", global_sum)
+        print("Global sum:", global_sum)
 
 # The above code for assembling the sum_buffer into global_sum can be avoided by using Gather instead of gather
         
 #    global_sum = np.empty(dim)
 #    row_com.Gather(column_sum, global_sum, root=0)
 #    if row_com.Get_rank() == 0:
-#        print("Global partial sum:", global_sum)
+#        print("Global sum:", global_sum)
