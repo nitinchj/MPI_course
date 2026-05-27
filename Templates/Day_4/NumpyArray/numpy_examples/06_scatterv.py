@@ -1,0 +1,30 @@
+from mpi4py import MPI
+import numpy as np
+
+comm = MPI.COMM_WORLD
+
+if comm.rank == 0:
+    sendbuf = np.arange(15.0)
+
+    # count: the size of each sub-task
+    base, rem = divmod(sendbuf.size, comm.size)
+    count = np.full(shape=comm.size, fill_value=base)
+    count[:rem] += 1
+
+else:
+    sendbuf = None  # not used but syntax error if unset
+
+    # initialize count on worker processes
+    count = np.zeros(comm.size, dtype=int)
+
+# broadcast count
+comm.Bcast(count, root=0)
+
+# initialize recvbuf on all processes
+recvbuf = np.zeros(count[comm.rank])
+
+comm.Scatterv([sendbuf, count], recvbuf, root=0)
+
+print(f"After Scatterv, process {comm.rank} has data:", recvbuf)
+
+
