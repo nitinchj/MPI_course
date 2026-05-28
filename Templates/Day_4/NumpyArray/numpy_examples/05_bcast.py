@@ -6,7 +6,7 @@ comm = MPI.COMM_WORLD
 if comm.rank == 0:
     data = np.arange(4.0)
 else:
-    data = np.zeros(4)
+    data = np.empty(4)
 
 comm.Bcast(data, root=0)
 

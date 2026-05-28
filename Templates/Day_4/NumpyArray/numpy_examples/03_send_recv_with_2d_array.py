@@ -9,6 +9,6 @@ if comm.rank == 0:
         comm.Send(data, dest=i, tag=i)
         print(f"Process {comm.rank} sent data:", data)
 else:
-    data = np.zeros(16).reshape(4, 4)
+    data = np.empty(16).reshape(4, 4)
     comm.Recv(data, source=0, tag=comm.rank)
     print(f"Process {comm.rank} received data:", data)

@@ -6,7 +6,7 @@ comm = MPI.COMM_WORLD
 partial = np.arange(10.) * comm.rank
 print(f"Before Reduce, partial on process {comm.rank} is:", partial)
 
-total = np.zeros_like(partial)
+total = np.empty_like(partial)
 comm.Reduce(partial, total, op=MPI.SUM, root=0)
 if comm.rank == 0:
     print(f"After Reduce, total on process {comm.rank} is:", total)

@@ -15,13 +15,13 @@ else:
     sendbuf = None  # not used but syntax error if unset
 
     # initialize count on worker processes
-    count = np.zeros(comm.size, dtype=int)
+    count = np.empty(comm.size, dtype=int)
 
 # broadcast count
 comm.Bcast(count, root=0)
 
 # initialize recvbuf on all processes
-recvbuf = np.zeros(count[comm.rank])
+recvbuf = np.empty(count[comm.rank], dtype=float)
 
 comm.Scatterv([sendbuf, count], recvbuf, root=0)
 
